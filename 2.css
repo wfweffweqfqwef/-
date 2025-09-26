@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  background: url("434.png.png") no-repeat center center/cover;
+  height: 100vh;
+  color: white;
+  padding: 20px 50px;
+  position: relative;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 70px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 20px;
+  padding: 5px 10px;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  padding: 5px;
+  border-radius: 20px;
+}
+
+.search span {
+  margin-left: 5px;
+  color: black;
+}
+
+.content {
+  max-width: 500px;
+  margin-top: 100px;
+}
+
+.content h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.content .subtitle {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #ccc;
+}
+
+.btn {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 10px 20px;
+  background: white;
+  color: black;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.description {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.images {
+  position: absolute;
+  bottom: 50px;
+  right: 50px;
+}
+
+.pasta {
+  width: 500px;
+}
+
+.sauce {
+  position: absolute;
+  width: 200px;
+  bottom: -170px;
+  left: -120px;
+}
+
+.basil {
+  position: absolute;
+  width: 300px;
+  bottom: 0;
+  right: -60px;
+}
+hero{
+  background: url("560.png") no-repeat center center/cover;
+  height: -100vh;
+  color: white;
+  padding: 20px 50px;
+  position: relative;
+}
